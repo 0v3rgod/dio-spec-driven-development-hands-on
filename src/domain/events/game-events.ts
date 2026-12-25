@@ -19,7 +19,9 @@ export type AreaId =
   | "forest-of-illusion"
   | "chocolate-island"
   | "valley-of-bowser"
-  | "star-road";
+  | "star-road"
+  | "green-hill-zone"
+  | "marble-zone";
 
 export type ExitKind = "normal" | "secret" | "keyhole";
 
